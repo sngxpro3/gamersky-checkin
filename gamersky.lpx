@@ -1,0 +1,8 @@
+#!name=游民星空自动签到
+#!desc=打开 App 捕获签到请求（自动补 Content-Type 修正服务端 415），每天 00:05 自动重放签到；接口为 http 明文，无需 MITM
+#!author=月华凝霜
+#!homepage=https://github.com/sngxpro3/gamersky-checkin
+
+[Script]
+http-request ^http://router\d+\.gamersky\.com/@/userData/checkIn/v2/ script-path=https://raw.githubusercontent.com/sngxpro3/gamersky-checkin/main/gamersky-checkin.js, requires-body=true, timeout=10, tag=游民星空获取签到请求
+cron "5 0 * * *" script-path=https://raw.githubusercontent.com/sngxpro3/gamersky-checkin/main/gamersky-checkin.js, timeout=60, tag=游民星空签到
