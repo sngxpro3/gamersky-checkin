@@ -1,5 +1,6 @@
 /*
 游民星空自动签到（双模式：http-request 捕获 + cron 重放，Env 跨平台）
+作者：少年歌行 pro｜频道：@sngxpost（https://t.me/sngxpost）
 
 原理（2026-12-24 Loon MCP 实抓 captureId 30）：
 App 冷启动自动 POST http://router11.gamersky.com/@/userData/checkIn/v2/<版本>/<用户ID>/App_iOS
