@@ -1,6 +1,6 @@
 #!name=游民星空自动签到
-#!desc=打开 App 自动捕获签到请求存入 BoxJs（自动补 Content-Type 修正服务端 415），每天 00:05 自动重放签到；接口为 http 明文，无需 MITM，配置后全自动运行
-#!author=月华凝霜
+#!desc=打开 App 自动捕获签到请求存入 BoxJs（自动补 Content-Type 修正服务端 415），每天 00:05 自动重放签到；接口为 http 明文，无需 MITM，配置后全自动运行｜频道 @sngxpost
+#!author=少年歌行 pro
 #!tag=签到
 #!homepage=https://github.com/sngxpro3/gamersky-checkin
 #!icon=https://www.gamersky.com/favicon.ico
