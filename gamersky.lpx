@@ -6,6 +6,9 @@
 #!icon=https://www.gamersky.com/favicon.ico
 #!date=2026-12-25 09:00:00
 
+[Argument]
+checkin_time = input,"5 0 * * *",tag=签到时间（cron）
+
 [Script]
 http-request ^http://router\d+\.gamersky\.com/@/userData/checkIn/v2/ script-path=https://raw.githubusercontent.com/sngxpro3/gamersky-checkin/main/gamersky-checkin.js, requires-body=true, timeout=10, tag=游民星空获取签到请求
-cron "5 0 * * *" script-path=https://raw.githubusercontent.com/sngxpro3/gamersky-checkin/main/gamersky-checkin.js, timeout=60, tag=游民星空签到
+cron ${checkin_time} then script("https://raw.githubusercontent.com/sngxpro3/gamersky-checkin/main/gamersky-checkin.js") with tag="游民星空签到", timeout=60
