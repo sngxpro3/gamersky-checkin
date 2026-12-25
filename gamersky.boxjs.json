@@ -1,1 +1,32 @@
-{"apps":[{"author":"@Sngxlite","id":"sngxlite.gamersky","keys":["gamersky_checkin_req","gamersky_notify"],"name":"游民星空签到","settings":[{"desc":"是否发送签到结果通知","id":"gamersky_notify","name":"签到通知","type":"boolean","val":true},{"desc":"由抓取脚本自动写入，无需手填；含登录态，不要外传","id":"gamersky_checkin_req","name":"签到请求（自动捕获）","type":"textarea","val":""}]}],"author":"@Sngxlite","id":"sngxlite.app.sub","name":"Sngxlite 脚本订阅"}
+{
+  "apps": [
+    {
+      "author": "@少年歌行 pro",
+      "id": "sngxlite.gamersky",
+      "keys": [
+        "gamersky_checkin_req",
+        "gamersky_notify"
+      ],
+      "name": "游民星空签到",
+      "settings": [
+        {
+          "desc": "是否发送签到结果通知",
+          "id": "gamersky_notify",
+          "name": "签到通知",
+          "type": "boolean",
+          "val": true
+        },
+        {
+          "desc": "由抓取脚本自动写入，无需手填；含登录态，不要外传",
+          "id": "gamersky_checkin_req",
+          "name": "签到请求（自动捕获）",
+          "type": "textarea",
+          "val": ""
+        }
+      ]
+    }
+  ],
+  "author": "@少年歌行 pro",
+  "id": "sngxlite.app.sub",
+  "name": "Sngxlite 脚本订阅"
+}
